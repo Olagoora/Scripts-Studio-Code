@@ -1,19 +1,48 @@
-* text=auto
+[attr]rust eol=lf whitespace=tab-in-indent,trailing-space,tabwidth=4 diff=rust
+rust/[attr]rust text eol=lf whitespace=tab-in-indent,trailing-space,tabwidth=4
+[attr]ml text eol=lf -merge working-tree-encoding=UTF-8
+[attr]zig text eol=crlf whitespace=tab-in-indent,cr-at-eol
+
+* text=auto eol=lf
+
 LICENSE.txt eol=crlf
 LICENSE eol=crlf
+LICENSE/** eol=crlf
 ThirdPartyNotices.txt eol=crlf
+
+*.cpp rust diff=auto
+*.h rust diff=auto
+**.rs rust diff=rust linguist-language=rust
+**.rst linguist-language=rust
+*.cs text diff=csharp
 *.bat eol=crlf
 *.cmd eol=crlf
 *.ps1 eol=lf
 *.sh eol=lf
 *.rtf -text
+*.exe binary
+*.png binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.tiff binary
+*.csproj text merge=union
+*.vbproj text merge=union
+*.fsproj text merge=union
+*.dbproj text merge=union
 **.json linguist-language=jsonc
-**.ml* text eol=lf linguist-language=OCaml
+**.ml* eol=lf linguist-language=OCaml text
+**.zig zig text
 **.exe filter=lfs diff=lfs merge=lfs -text
+
+Cargo.lock linguist-generated=false
+**Cargo.lock linguist-generated=false
+
 test/componentFixtures/.screenshots/**/*.png filter=lfs diff=lfs merge=lfs -text
 extensions/** filter=lfs diff=lfs merge=lfs -text
-src/** filter=lfs diff=lfs merge=lfs -text
+src/** filter=lfs diff=histogram merge=lfs -text
 .src/** filter=lfs diff=lfs merge=lfs -text
-.src/cli/** filter=lfs diff=lfs merge=lfs -text
-cli/** filter=lfs diff=lfs merge=lfs -text
-wiki/** filter=lfs diff=lfs merge=lfs -text
+# rust/** eol=lf filter=lfs diff=rust merge=lfs whitespace=tabwidth=4 -text
+# =
+rust/** rust filter=lfs diff=rust merge=lfs whitespace=tabwidth=4 -text
+rust/**.rs filter=lfs diff=rust merge=lfs

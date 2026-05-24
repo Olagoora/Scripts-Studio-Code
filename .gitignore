@@ -431,7 +431,6 @@ MigrationBackup/
 FodyWeavers.xsd
 
 # VS Code files for those working on multiple tools
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -781,13 +780,17 @@ All.gitignore
 !*.gitignore
 !.gitignore
 
+rust/.gitattributes
+!*.gitattributes
+
 # ps1
 depot.sh
 git.ps1
 !*.ps1
 
 # txt
-!got.mod
+!go.mod
+!go.sum
 
 !obj/
 
@@ -796,4 +799,12 @@ git.ps1
 # Repo dune of ocaml
 dune/
 dune/**
-!dune.exe
+![app][bin][build][cli][doc][extensions][fsharp][lib][Newtonsoft.Json][node_modules][obj][ocaml][remote][resources][rust][scripts][src][src.zig][stdlib][test][tests][utils][vcpkg]/**/dune
+
+ocaml/
+ocaml/**
+wiki/
+wiki/**
+
+win[32][64]
+!resources/win[32][64]

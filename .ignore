@@ -1,0 +1,10 @@
+# Make vscode *not* count `bootstrap.toml` and `config.toml` as ignored, so it is included in search
+!/bootstrap.toml
+!/config.toml
+!/Cargo.toml
+
+!/.git-blame-ignore-revs
+!/.gitattributes
+!/.gitconfig
+!/.gitignore
+!/.gitmodules

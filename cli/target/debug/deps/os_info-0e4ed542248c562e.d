@@ -1,3 +1,11 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:5f27e51d993545440226b0b919e4b205f7426f3a7031455e271ef358fb7c2df9
-size 2394
+C:\Users\Utilisateur\Scripts-Studio-Code\cli\target\debug\deps\os_info-0e4ed542248c562e.d: C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\lib.rs C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\windows\mod.rs C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\windows\winapi.rs C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\bitness.rs C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\info.rs C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\os_type.rs C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\version.rs
+
+C:\Users\Utilisateur\Scripts-Studio-Code\cli\target\debug\deps\libos_info-0e4ed542248c562e.rmeta: C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\lib.rs C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\windows\mod.rs C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\windows\winapi.rs C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\bitness.rs C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\info.rs C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\os_type.rs C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\version.rs
+
+C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\lib.rs:
+C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\windows\mod.rs:
+C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\windows\winapi.rs:
+C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\bitness.rs:
+C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\info.rs:
+C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\os_type.rs:
+C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\os_info-3.14.0\src\version.rs:

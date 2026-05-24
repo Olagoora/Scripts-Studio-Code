@@ -97,4 +97,3 @@ If you are interested in writing code to fix issues, please see [How to Contribu
 ## Thank You
 
 Your contributions to open source, large or small, make great projects like this possible. Thank you for taking the time to contribute.
->>>>>>> fe3ea42d8cb054df19408c0bd81b467ebfdb0245

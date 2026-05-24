@@ -1,3 +1,5 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:507c1c7fe44d243658090fdf0a6f89b1495bef691ac11c0828767a05e6404a7a
-size 543
+C:\Users\Utilisateur\Scripts-Studio-Code\cli\target\debug\build\libc-b0fe122c1b8daaa8\build_script_build-b0fe122c1b8daaa8.d: C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.181\build.rs
+
+C:\Users\Utilisateur\Scripts-Studio-Code\cli\target\debug\build\libc-b0fe122c1b8daaa8\build_script_build-b0fe122c1b8daaa8.exe: C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.181\build.rs
+
+C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.181\build.rs:

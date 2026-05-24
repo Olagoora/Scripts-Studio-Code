@@ -1,3 +1,5 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:bdae625b76ccc35aa82d8e0518aa7d48414c0e9fd00641a7e930bf2023cdfdab
-size 612
+C:\Users\Utilisateur\Scripts-Studio-Code\cli\target\debug\build\icu_normalizer_data-24c36712fcae8aef\build_script_build-24c36712fcae8aef.d: C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\icu_normalizer_data-2.1.1\build.rs
+
+C:\Users\Utilisateur\Scripts-Studio-Code\cli\target\debug\build\icu_normalizer_data-24c36712fcae8aef\build_script_build-24c36712fcae8aef.exe: C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\icu_normalizer_data-2.1.1\build.rs
+
+C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\icu_normalizer_data-2.1.1\build.rs:

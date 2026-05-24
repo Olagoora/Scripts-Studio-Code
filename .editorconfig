@@ -1,3 +1,5 @@
+# EditorConfig helps developers define and maintain consistent
+# coding styles between different editors and IDEs
 # EditorConfig is awesome: https://EditorConfig.org
 
 # top-most EditorConfig file
@@ -5,11 +7,84 @@ root = true
 
 # Tab indentation
 [*]
+charset = utf-8
 indent_style = tab
+indent_size = tab
+tab_width = 4
+insert_final_newline = true
 trim_trailing_whitespace = true
+
+[*.rs]
+max_line_length = 100
+
+[*.rst]
+indent_style = space
+indent_size = 2
+trim_trailing_whitespace = true
+insert_final_newline = true
+end_of_line = lf
 
 # The indent size used in the `package.json` file cannot be changed
 # https://github.com/npm/npm/pull/3180#issuecomment-16336516
 [{*.yml,*.yaml,package.json}]
 indent_style = space
 indent_size = 2
+
+[*.css]
+indent_style = tab
+
+[*.md]
+# double whitespace at end of line
+# denotes a line break in Markdown
+trim_trailing_whitespace = false
+
+[*.yml]
+indent_size = 2
+
+[*.ml*]
+indent_style = space
+
+[*.fs]
+fsharp_newline_between_type_definition_and_members=true
+fsharp_max_function_binding_width=40
+fsharp_max_if_then_else_short_width=60
+fsharp_max_infix_operator_expression=80
+fsharp_max_array_or_list_width=80
+fsharp_max_array_or_list_number_of_items=5
+fsharp_max_dot_get_expression_width=80
+fsharp_multiline_block_brackets_on_same_column=true
+fsharp_multiline_bracket_style=aligned
+fsharp_keep_max_number_of_blank_lines=1
+
+[*.fsi]
+fsharp_newline_between_type_definition_and_members=true
+fsharp_keep_max_number_of_blank_lines=1
+
+[*.fs*]
+fsharp_newline_between_type_definition_and_members=true
+fsharp_keep_max_number_of_blank_lines=1
+
+[*.{h.in,ac,m4}]
+indent_style = space
+indent_size = 2
+
+[*.{c,h,sh}]
+indent_style = tab
+indent_size = 4
+
+[Makefile]
+indent_style = tab
+
+# some tests need trailing whitespace in output snapshots
+[tests/**]
+trim_trailing_whitespace = false
+# for actual source code files of test, we still don't want trailing whitespace
+[tests/**.{rs,js}]
+trim_trailing_whitespace = true
+# these specific source files need to have trailing whitespace.
+[tests/ui/{frontmatter/frontmatter-whitespace-3.rs,parser/shebang/shebang-space.rs}]
+trim_trailing_whitespace = false
+
+[src/llvm-project]
+indent_style = unset
+indent_size = unset

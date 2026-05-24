@@ -1,3 +1,5 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:3f8a40ee9fdbc25e300f323631eacde9138ba631dbe1df4043d09364cba7ba2b
-size 547
+C:\Users\Utilisateur\Scripts-Studio-Code\cli\target\debug\build\winapi-1a9311ba6b1ddbea\build_script_build-1a9311ba6b1ddbea.d: C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\winapi-0.3.9\build.rs
+
+C:\Users\Utilisateur\Scripts-Studio-Code\cli\target\debug\build\winapi-1a9311ba6b1ddbea\build_script_build-1a9311ba6b1ddbea.exe: C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\winapi-0.3.9\build.rs
+
+C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\winapi-0.3.9\build.rs:

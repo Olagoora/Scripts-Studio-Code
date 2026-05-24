@@ -1,3 +1,6 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:8244249ffcf9c7289f9bea5323145f69d6e3ebc85c5d4bbe40ef2174bf03e8df
-size 847
+C:\Users\Utilisateur\Scripts-Studio-Code\cli\target\debug\deps\anstyle_query-1e73e206d2c50052.d: C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-query-1.1.5\src\lib.rs C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-query-1.1.5\src\windows.rs
+
+C:\Users\Utilisateur\Scripts-Studio-Code\cli\target\debug\deps\libanstyle_query-1e73e206d2c50052.rmeta: C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-query-1.1.5\src\lib.rs C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-query-1.1.5\src\windows.rs
+
+C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-query-1.1.5\src\lib.rs:
+C:\Users\Utilisateur\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-query-1.1.5\src\windows.rs:
