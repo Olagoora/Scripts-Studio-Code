@@ -32,6 +32,7 @@ ThirdPartyNotices.txt eol=crlf
 *.dbproj text merge=union
 **.json linguist-language=jsonc
 **.ml* eol=lf linguist-language=OCaml text
+!ocaml/**.ml* eol=lf linguist-language=Rust text
 **.zig zig text
 **.exe filter=lfs diff=lfs merge=lfs -text
 
