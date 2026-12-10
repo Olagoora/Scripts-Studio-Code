@@ -4,8 +4,7 @@
 	required = true
 	clean = git-lfs clean -- %f
 [user]
-	name = Laël Hadjes-Glatard
-	email = lael.hadjes.glatard@gmail.com
+	name = Olagoora
 [gui]
 	recentrepo = C:/Users/Utilisateur/Scritps-Studio-Code
 [safe]
